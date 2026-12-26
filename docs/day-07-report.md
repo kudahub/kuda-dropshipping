@@ -32,6 +32,16 @@ The user has approved external setup, with:
 No domain, hosting or merchant account was purchased or created because official
 availability and registration paths could not be verified in this session.
 
+## Launch attempt - 2026-12-26
+
+- Confirmed `kuda-x.co.za` is available through Domains.co.za.
+- First-year domain price: R99.00.
+- Domain Protection was included at R69.00.
+- Cart total due today: R168.00.
+- The registrar `/checkout` route returned a page-not-found response.
+- Domain registration was not completed.
+- Hosting and Ozow merchant setup were not activated.
+
 The local application foundation is working, but essential external conditions
 remain unverified:
 
