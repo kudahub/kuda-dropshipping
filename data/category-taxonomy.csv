@@ -1,0 +1,28 @@
+name,slug,parent_slug
+Living Room,living-room,
+Sofas and Couches,sofas-couches,living-room
+TV Stands,tv-stands,living-room
+Coffee Tables,coffee-tables,living-room
+Rugs and Decor,rugs-decor,living-room
+Bedroom,bedroom,
+Beds and Bed Frames,beds-bed-frames,bedroom
+Mattresses,mattresses,bedroom
+Headboards,headboards,bedroom
+Bedding and Storage,bedding-storage,bedroom
+Home Appliances,home-appliances,
+Refrigerators and Freezers,refrigerators-freezers,home-appliances
+Washing Machines,washing-machines,home-appliances
+Air Fryers,air-fryers,home-appliances
+Technology and Entertainment,technology-entertainment,
+Smart TVs,smart-tvs,technology-entertainment
+Laptops,laptops,technology-entertainment
+Monitors,monitors,technology-entertainment
+Smartphones,smartphones,technology-entertainment
+Headphones,headphones,technology-entertainment
+Technology Accessories,technology-accessories,technology-entertainment
+Home and Office,home-office,
+Desk Organisers,desk-organisers,home-office
+Laptop Stands,laptop-stands,home-office
+Lighting,lighting,home-office
+Storage Solutions,storage-solutions,home-office
+Home Office Furniture,home-office-furniture,home-office
