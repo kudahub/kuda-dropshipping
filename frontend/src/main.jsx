@@ -14,7 +14,7 @@ function App() {
   const [analytics, setAnalytics] = useState(null);
 
   useEffect(() => {
-    fetch("http://localhost:8000/analytics/summary")
+    fetch("http://127.0.0.1:8000/analytics/summary")
       .then((response) => response.ok ? response.json() : null)
       .then(setAnalytics)
       .catch(() => setAnalytics(null));

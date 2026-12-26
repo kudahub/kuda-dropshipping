@@ -42,6 +42,16 @@ availability and registration paths could not be verified in this session.
 - Domain registration was not completed.
 - Hosting and Ozow merchant setup were not activated.
 
+## Local launch - 2026-12-26
+
+- Storefront: `http://127.0.0.1:5173`
+- API: `http://127.0.0.1:8000`
+- API health: verified
+- Analytics: verified
+- Frontend dashboard: verified in browser
+- Local CORS: configured for `127.0.0.1:5173`
+- Payment checkout: prototype only; no live payment is enabled
+
 The local application foundation is working, but essential external conditions
 remain unverified:
 
